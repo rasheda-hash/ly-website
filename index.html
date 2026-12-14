@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Something For You</title>
+
+<style>
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #ffe0eb, #fff5f7);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        background: white;
+        width: 90%;
+        max-width: 450px;
+        padding: 50px 30px;
+        border-radius: 25px;
+        text-align: center;
+        box-shadow: 0 10px 40px rgba(200, 100, 130, 0.15);
+    }
+
+    h1 {
+        color: #d94f78;
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    p {
+        color: #886778;
+        font-size: 17px;
+        margin-bottom: 25px;
+    }
+
+    button {
+        background: #e76b91;
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        border-radius: 30px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #d94f78;
+        transform: scale(1.08);
+    }
+
+</style>
+
+</head>
+<body>
+
+    <h1>Heyy Bebo!❤️</h1>
+    <p>Do you know how much you're special to me?</p>
+    <button onclick="showMessage()">Click me ❤️</button>
+
+<div id="message" style="display: none;">
+
+    <h1>A Little Reminder 💗</h1>
+
+    <p>You are someone worth appreciating.</p>
+
+    <p> I hope you always have a happy life <br> And always be the best older sister to me.</p>
+
+    <button onclick="showFinal()">There's one more thing...</button>
+
+</div>
+
+<script>
+
+function showMessage() {
+
+    document.querySelector("body > h1").style.display = "none";
+    document.querySelector("body > p").style.display = "none";
+    document.querySelector("body > button").style.display = "none";
+
+    document.getElementById("message").style.display = "block";
+
+}
+
+function showFinal() {
+
+    document.getElementById("message").innerHTML = `
+        <h1>One Last Thing... 💌</h1>
+        <p>I have something to tell you.</p>
+        <button onclick="revealLove()">Reveal the secret ❤️</button>
+    `;
+
+}
+
+function revealLove() {
+
+    document.getElementById("message").innerHTML = `
+        <h1>I Love You ❤️</h1>
+        <p>I'm so glad you're in my life.</p>
+        <p>You make the world a little better just by being in it.</p>
+        <h3>Made with love, just for you <br> Rashed...❤️</h3>
+    `;
+
+}
+
+</script>
+
+</body>
+</html>
